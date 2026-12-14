@@ -54,7 +54,7 @@ beats:
     canon: proposed
     requires: [ch03]
     characters: [emma-baptiste, rich-baptiste, sam-okafor, dr-kaplan, general-jameson]
-    reveals: [crew-announced, comms-delay-rules]
+    reveals: [crew-announced, comms-rules]
   - id: ch05
     act: act1
     title: Goodbyes / Launch

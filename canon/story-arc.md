@@ -9,10 +9,10 @@
   **Branch point B1** (fan): what does Emma bring from home? (vial / grandmother's letter / Rich's recording)
 
 ## Act II — Terra (Landfall) · Ch.6–12
-- Landing, first footprints, wonder. Video calls with delay. The microbial life confirmed (script). Public joy.
+- Landing, first footprints, wonder. Live video calls over the quantum link. The microbial life confirmed (script). Public joy.
 - The **root-sync pulse**: plants are timing themselves to *Earth's* day. Sam isolates the isotope signature.
 - Kaplan & Jameson decide to withhold the anomaly. Emma writes Rich a code-in-plain-sight message (botany terms).
-- **Midpoint — The Orchard:** a grid of identical trees, planted. Terra's life was *seeded*, long ago.
+- **Midpoint — The Orchard:** a grid of identical trees, planted. Terra's life was *seeded*, long ago. *(twist locked)*
   **Branch point B2** (fan): who should Emma tell first — Rich / Sam / Kaplan?
 
 ## Act III — Signal (Earth ⇄ Terra) · Ch.13–19
@@ -24,7 +24,7 @@
 
 ## Act IV — Return or Roots · Ch.20–end
 - Terra's "seeders" didn't plant us a gift — they planted a **mirror**: Terra was prepared as a home *for the
-  species it expected to arrive*. We were guided here. The real question: invited, or harvested?
+  species it expected to arrive*. We were guided here. The real question: invited, or harvested? *(twist locked; the answer stays open and fan-influenced)*
 - Emma's choice: stay, return, or send the seed home. Rich's choice: accept the risk and go to her.
   **Branch point B4** (fan): the ending's shape (reunion on Terra / reunion on Earth / separation with a legacy).
 
@@ -32,7 +32,7 @@
 | Theme | Hook |
 |---|---|
 | Roots / memory | Emma's grandmother's seed; plants "remember" Earth |
-| Distance & honesty | Message delay; what each tells the other |
+| Distance & honesty | Instant contact but no way home for years; what each chooses to tell the other |
 | Wonder vs. control | Groen/Jameson vs. Emma/Rich |
 | Love as trust | Sam's crush as a test, not a villain |
 
