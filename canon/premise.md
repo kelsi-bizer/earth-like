@@ -1,12 +1,13 @@
 # EARTH-LIKE — Premise & Series Bible
 
-**Genre:** Sci-fi drama / slow-burn mystery. **Format:** Novel + serialized transmedia ("living story").
-**Core relationship:** Emma (on Terra) and Rich (on Earth) — love across 4+ light-years of delay and silence.
+**Genre:** Sci-fi drama / slow-burn mystery. **Format:** Living story with no fixed ending: character social accounts + micro-drama videos, built on a story bible.
+**Rating:** Mature (R) (locked). **First platforms:** short-video apps + our own age-gated website (locked).
+**Core relationship:** Emma (on Terra) and Rich (on Earth) — love across ~3 light-years, joined by an instant quantum link — and strained by what they can't reach and what they choose not to say.
 
 ## Logline
 In 2043, humanity confirms Terra — a planet 7% larger than Earth, with liquid water and almost identical
 biochemistry. Botanist Dr. Emma Baptiste, whose work proved the plants are chemically *too* familiar, joins the
-first human team to land there. Her husband Rich stays behind as the voice in her ear — until the signals from
+Terra Program Office's first human team to land there. Her husband Rich stays behind as the voice in her ear — until the signals from
 Terra stop matching what Emma says she's seeing.
 
 ## The big question
@@ -22,7 +23,7 @@ planted the idea (and the seeds) first?
 
 ## Tone
 Warm, grounded, wondering — *Contact* / *Arrival* / *The Martian* warmth, with a growing *Annihilation* unease.
-Hard-ish sci-fi: plausible science, human stakes. No villains-for-villainy's-sake; institutions are the pressure.
+Hard-ish sci-fi: plausible science (one big leap: the instant quantum link), human stakes. Rated R: violence, intimacy and grief can be shown, never gratuitously. No villains-for-villainy's-sake; institutions are the pressure.
 
 ## Canon tiers (how we label truth)
 | Tier | Meaning | Who can change it |
